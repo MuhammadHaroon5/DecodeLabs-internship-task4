@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My E-Commerce Store</title>
+    <link rel="stylesheet" href="Styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div id="loading">
+        <div class="spinner"></div>
+      </div>
+
+      <form class="product-form" id="create-product">
+        <div class="section-header">
+          <div>
+            <h2 class="title" id="form-title">Create Product</h2>
+            <p class="subtitle" id="form-subtitle">
+              Add a new product to your store
+            </p>
+          </div>
+          <button class="w-fit" type="reset">Back</button>
+        </div>
+        <div class="group">
+          <label for="name">Product Name</label>
+          <input type="text" id="name" placeholder="e.x. Laptop" required />
+        </div>
+
+        <div class="row">
+          <div class="group">
+            <label for="price">Price (in $)</label>
+            <input type="number" id="price" placeholder="99.99" required />
+          </div>
+
+          <div class="group">
+            <label for="category">Category</label>
+            <select name="category" id="category">
+              <option class="opt" value="">Select Category</option>
+              <option class="opt" value="Electronics">Electronics</option>
+              <option class="opt" value="Fashion">Fashion</option>
+              <option class="opt" value="Living">Living</option>
+              <option class="opt" value="Cosmetics">Cosmetics</option>
+              <option class="opt" value="Health">Health</option>
+              <option class="opt" value="Sports & Fitness">
+                Sports & Fitness
+              </option>
+              <option class="opt" value="Books">Books</option>
+              <option class="opt" value="Groceries">Groceries</option>
+              <option class="opt" value="Jewelry">Jewelry</option>
+              <option class="opt" value="Luggage">Luggage</option>
+              <option class="opt" value="Gaming">Gaming</option>
+              <option class="opt" value="Other">Other</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="group">
+          <label for="desc">Description</label>
+          <textarea
+            id="desc"
+            placeholder="Write Something...."
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit" id="form-button">Create Product</button>
+      </form>
+
+      <section class="products-container" id="all-products">
+        <div id="products-header">
+          <header class="search-header">
+            <input type="text" id="search-product" placeholder="Search Product..." />
+          </header>
+          <div class="section-header mt-5">
+            <div>
+              <h2 class="title">All Products</h2>
+              <p class="subtitle">Manage and view your store products</p>
+            </div>
+            <button onclick="showAddProduct()" class="w-fit">Add New</button>
+          </div>
+        </div>
+        <div class="products" id="products-wrapper">
+          <!-- <div class="product-card">
+
+            <div class="product-content">
+              <span class="category">Electronics</span>
+
+              <h3>iPhone 15 Pro</h3>
+
+              <p>
+                Powerful smartphone with premium design and advanced camera
+                system.
+              </p>
+
+              <div class="product-footer">
+                <span class="price">$999</span>
+
+                <div class="actions">
+                  <button class="edit-btn">Edit</button>
+
+                  <button class="delete-btn">Delete</button>
+                </div>
+              </div>
+            </div>
+          </div> -->
+        </div>
+      </section>
+    </div>
+
+    <!-- ! JS -->
+    <script src="Script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "decodelabs-internship-project-3",
+  "version": "1.0.0",
+  "description": "A backend project with MongoDB as intern at DecodeLabs",
+  "license": "ISC",
+  "author": "Haroon M",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "mongoose": "^9.6.3"
+  }
+}
